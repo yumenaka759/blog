@@ -17,19 +17,19 @@ Enjoy exploring Hagi’s local flavors and specialties. Below are three recommen
 
 A lively roadside market located beside Hagi’s fishing port, offering fresh local seafood, regional produce, Hagi souvenirs, and casual dining.
 
-[https://maps.app.goo.gl/ouFkEgjHpXTmDsyX8]()
+[https://maps.app.goo.gl/ouFkEgjHpXTmDsyX8](Hagi Seamart)
 
 - Mitsukuni Honten
 
 光国本店 Traditional Japanese Confectionery A historic confectionery shop renowned for traditional sweets crafted with Hagi’s signature Natsumikan (Japanese summer orange).
 
-[https://maps.app.goo.gl/akkeZHWYHifeeuKN7]()
+[https://maps.app.goo.gl/akkeZHWYHifeeuKN7](Mitsukuni Honten)
 
 - Yokoyama Shoten 横山商店 Souvenirs & Natsumikan Soft-Serve
 
 A welcoming souvenir shop near the Hagi Castle Town area, popular for refreshing Natsumikan soft-serve ice cream, local gifts, and bicycle rentals.
 
-[https://maps.app.goo.gl/qQyFLtQAYbiAypSNA]()
+[https://maps.app.goo.gl/qQyFLtQAYbiAypSNA](Yokoyama Shoten)
 
 ### Visitor Tip: 
 
